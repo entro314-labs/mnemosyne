@@ -32,6 +32,9 @@ sources it came from.
   the same rendered content, but sidecars and indexes stamp a fresh `generated_at`,
   so output is deliberately not byte-for-byte reproducible.
 
+### Removed
+- Automated test suite (`tests/`), pytest and its configuration, and the Pytest and CLI smoke-test steps in CI and the release workflow.
+
 ### Fixed
 - **The MCP server and `syne recall` scoped a project by the registry, not by the
   working tree that identified it.** With the lossy slug encoding, the registry's

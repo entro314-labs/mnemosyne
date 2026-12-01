@@ -468,11 +468,6 @@ src/mnemosyne/
   mcp_server.py     # MCP 2.0 MCPServer with 19 read-only tools
   installer.py      # syne install / uninstall — deploys plugin to ~/.claude/plugins/
   plugin_assets/    # bundled plugin templates (.claude-plugin/, skills/, commands/, .mcp.json)
-tests/
-  test_parser.py / test_render.py / test_formats.py / test_cli_helpers.py
-  test_clean.py / test_workspace.py / test_installer.py / test_mcp_server.py
-  test_memory.py / test_artifacts.py / test_artifact_export.py
-  test_query.py / test_recall.py / test_align.py
 ```
 
 ## License

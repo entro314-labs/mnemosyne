@@ -169,7 +169,6 @@ def _derive_friendly_name(local_path: str | None, slug: str) -> str:
 
 def discover_projects(claude_root: Path | None = None) -> list[ProjectEntry]:
     """Walk ~/.claude/projects/* and resolve each slug to a real local path."""
-    # Resolve at call time so monkeypatching CLAUDE_PROJECTS in tests works.
     root = claude_root if claude_root is not None else CLAUDE_PROJECTS
     if not root.is_dir():
         return []
